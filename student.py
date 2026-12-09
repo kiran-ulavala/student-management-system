@@ -1,3 +1,1 @@
-print ("Kiran Ulavala")
-
-print ("Student details updated")
+print("Student Management system main version")
